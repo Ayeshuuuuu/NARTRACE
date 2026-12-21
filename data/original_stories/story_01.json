@@ -1,0 +1,61 @@
+{
+  "story_id": "story_01",
+  "characters": [
+    {
+      "character_id": "C1",
+      "name": "Maya",
+      "aliases": [],
+      "role": "Protagonist",
+      "motivation": "Protect her family",
+      "goal": "Help her brother",
+      "evidence": "Maya decides to help her brother protect their family."
+    },
+    {
+      "character_id": "C2",
+      "name": "Arun",
+      "aliases": [],
+      "role": "Supporting character",
+      "motivation": "Protect his family",
+      "goal": "Keep his family safe",
+      "evidence": "Arun explains that he was trying to protect the family."
+    }
+  ],
+  "relationships": [
+    {
+      "source_character_id": "C1",
+      "target_character_id": "C2",
+      "relationship_type": "Sibling",
+      "status": "Trusting"
+    }
+  ],
+  "events": [
+    {
+      "event_id": "E1",
+      "description": "Maya discovers a secret.",
+      "character_ids": ["C1"],
+      "sequence": 1,
+      "cause_event_ids": []
+    },
+    {
+      "event_id": "E2",
+      "description": "Maya confronts Arun.",
+      "character_ids": ["C1", "C2"],
+      "sequence": 2,
+      "cause_event_ids": ["E1"]
+    },
+    {
+      "event_id": "E3",
+      "description": "Arun explains the threat.",
+      "character_ids": ["C2"],
+      "sequence": 3,
+      "cause_event_ids": ["E2"]
+    },
+    {
+      "event_id": "E4",
+      "description": "Maya decides to help Arun.",
+      "character_ids": ["C1", "C2"],
+      "sequence": 4,
+      "cause_event_ids": ["E3"]
+    }
+  ]
+}
