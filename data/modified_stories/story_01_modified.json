@@ -1,0 +1,63 @@
+
+{
+  "story_id": "story_01_modified",
+  "characters": [
+    {
+      "character_id": "C1",
+      "name": "Maya",
+      "aliases": [],
+      "role": "Protagonist",
+      "motivation": "Protect her family",
+      "goal": "Discover the truth about Arun",
+      "evidence": "Maya begins to suspect Arun."
+    },
+    {
+      "character_id": "C2",
+      "name": "Arun",
+      "aliases": [],
+      "role": "Supporting character",
+      "motivation": "Protect his own interests",
+      "goal": "Hide the truth",
+      "evidence": "Arun refuses to reveal the complete truth."
+    }
+  ],
+  "relationships": [
+    {
+      "source_character_id": "C1",
+      "target_character_id": "C2",
+      "relationship_type": "Sibling",
+      "status": "Distrustful",
+      "evidence": "Maya begins to suspect Arun of hiding the truth."
+    }
+  ],
+  "events": [
+    {
+      "event_id": "E1",
+      "description": "Maya discovers a secret.",
+      "character_ids": ["C1"],
+      "sequence": 1,
+      "cause_event_ids": []
+    },
+    {
+      "event_id": "E2",
+      "description": "Maya confronts Arun.",
+      "character_ids": ["C1", "C2"],
+      "sequence": 2,
+      "cause_event_ids": ["E1"]
+    },
+    {
+      "event_id": "E3",
+      "description": "Arun refuses to reveal the complete truth.",
+      "character_ids": ["C2"],
+      "sequence": 3,
+      "cause_event_ids": ["E2"]
+    },
+    {
+      "event_id": "E4",
+      "description": "Maya begins to distrust Arun.",
+      "character_ids": ["C1", "C2"],
+      "sequence": 4,
+      "cause_event_ids": ["E3"]
+    }
+  ]
+}
